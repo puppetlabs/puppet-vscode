@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) and this project adheres to [Semantic Versioning](http://semver.org).
 
+## Unreleased
+
+### Fixed
+
+- (CAT-3059) Bump axios from 1.20.0 to 1.22.0 to address CVE-2026-139876, CVE-2026-144616, CVE-2026-149493, CVE-2026-149495, CVE-2026-151514, CVE-2026-151522, CVE-2026-151516, CVE-2026-151520, CVE-2026-151510, CVE-2026-151513, CVE-2026-151515, CVE-2026-144332, CVE-2026-144325, CVE-2026-144328, CVE-2026-144326, CVE-2026-144327
+
 ## [v1.5.7](https://github.com/puppetlabs/puppet-vscode/tree/v1.5.7) - 2026-06-03
 
 [Full Changelog](https://github.com/puppetlabs/puppet-vscode/compare/v1.5.6...v1.5.7)
